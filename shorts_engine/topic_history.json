@@ -17,7 +17,8 @@
     "ASMR - CRUNCHY ASMR 10/10 - 15",
     "Viral AI: Funny Moments - INSTANT REGRET MOMENTS",
     "Funny Moments - TOP 6 COMEDY CLIPS - 17",
-    "Viral AI: Accident & Crazy Moments - SUPERHUMAN REFLEXES"
+    "Viral AI: Accident & Crazy Moments - SUPERHUMAN REFLEXES",
+    "Viral AI: Accident & Crazy Moments - TOP 6 INSANE CLOSE CALLS"
   ],
   "used_titles": [
     "Aisa Sound Zindagi Me Pehle Kabhi Nahi Suna Hoga! 🎧🤤 #shorts",
@@ -37,7 +38,8 @@
     "Bhai Ye Kya Cheez Hai! Oddly Satisfying ASMR 🤯🔪 #shorts",
     "Number 1 Dekh Kar Pet Me Dard Ho Jayega! 😭😂 #shorts",
     "Duniya Ke Sabse Khurafaati Log! 🤣🔥 #shorts",
-    "Driver Ka Dimag Dekh Kar Hosh Ud Jayenge! 🤯🚗 #shorts"
+    "Driver Ka Dimag Dekh Kar Hosh Ud Jayenge! 🤯🚗 #shorts",
+    "1 Second Ki Der Aur Sab Khatam! 😱🔥 #shorts"
   ],
   "log": [
     {
@@ -177,6 +179,25 @@
       "title": "Driver Ka Dimag Dekh Kar Hosh Ud Jayenge! 🤯🚗 #shorts",
       "output_path": "/home/runner/work/Bloxi17.github.io/Bloxi17.github.io/shorts_engine/output/slot2_viral_ai__accident___20261010_131958.mp4",
       "video_url": "https://youtube.com/shorts/5vC-O0pZoS0",
+      "viral_factors": {
+        "boomed_reference": "Top 10 Crashes of the Decade",
+        "hook_strategy": "Pure Visual Dopamine & Auditory Immersion",
+        "tags": [
+          "shorts",
+          "viral",
+          "trending2026",
+          "accident&crazymoments",
+          "trending"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-10-10T18:14:02.177331",
+      "slot": "slot2",
+      "category": "Accident & Crazy Moments",
+      "title": "1 Second Ki Der Aur Sab Khatam! 😱🔥 #shorts",
+      "output_path": "/home/runner/work/Bloxi17.github.io/Bloxi17.github.io/shorts_engine/output/slot2_viral_ai__accident___20261010_181121.mp4",
+      "video_url": "https://youtube.com/shorts/NJUiEhyZY0g",
       "viral_factors": {
         "boomed_reference": "Top 10 Crashes of the Decade",
         "hook_strategy": "Pure Visual Dopamine & Auditory Immersion",
