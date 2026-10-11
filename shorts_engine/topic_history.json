@@ -18,7 +18,8 @@
     "Viral AI: Funny Moments - INSTANT REGRET MOMENTS",
     "Funny Moments - TOP 6 COMEDY CLIPS - 17",
     "Viral AI: Accident & Crazy Moments - SUPERHUMAN REFLEXES",
-    "Viral AI: Accident & Crazy Moments - TOP 6 INSANE CLOSE CALLS"
+    "Viral AI: Accident & Crazy Moments - TOP 6 INSANE CLOSE CALLS",
+    "Viral AI: Funny Moments - INSTANT REGRET MOMENTS"
   ],
   "used_titles": [
     "Aisa Sound Zindagi Me Pehle Kabhi Nahi Suna Hoga! 🎧🤤 #shorts",
@@ -39,7 +40,8 @@
     "Number 1 Dekh Kar Pet Me Dard Ho Jayega! 😭😂 #shorts",
     "Duniya Ke Sabse Khurafaati Log! 🤣🔥 #shorts",
     "Driver Ka Dimag Dekh Kar Hosh Ud Jayenge! 🤯🚗 #shorts",
-    "1 Second Ki Der Aur Sab Khatam! 😱🔥 #shorts"
+    "1 Second Ki Der Aur Sab Khatam! 😱🔥 #shorts",
+    "Duniya Ke Sabse Khurafaati Log! (Wait for #1) 🤣🔥 #shorts"
   ],
   "log": [
     {
@@ -206,6 +208,25 @@
           "viral",
           "trending2026",
           "accident&crazymoments",
+          "trending"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-10-11T13:51:49.094643",
+      "slot": "slot2",
+      "category": "Funny Moments",
+      "title": "Duniya Ke Sabse Khurafaati Log! (Wait for #1) 🤣🔥 #shorts",
+      "output_path": "/home/runner/work/Bloxi17.github.io/Bloxi17.github.io/shorts_engine/output/slot2_viral_ai__funny_mome_20261011_134858.mp4",
+      "video_url": "https://youtube.com/shorts/xQCVpTuESTs",
+      "viral_factors": {
+        "boomed_reference": "Try Not To Laugh 🤣 TOP 150 Crazy Funny Videos Ever 2026! 😂 | Funny Videos Compilation 2026 #182",
+        "hook_strategy": "Curiosity Gap (Teasing #1 Reward)",
+        "tags": [
+          "shorts",
+          "viral",
+          "trending2026",
+          "funnymoments",
           "trending"
         ]
       }
