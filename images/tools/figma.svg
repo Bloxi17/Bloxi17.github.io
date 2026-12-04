@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="540" viewBox="0 0 420 270" role="img" aria-label="FIGMA - Design Systems &amp; Wireframes">
+  <defs>
+    <linearGradient id="bg-figma" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="55%" stop-color="#222222"/>
+      <stop offset="100%" stop-color="#2B241E"/>
+    </linearGradient>
+    <radialGradient id="glow-figma" cx="78%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#FF6D1F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF6D1F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-figma" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#F5E7C6" stroke-opacity="0.05" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="270" rx="16" fill="url(#bg-figma)"/>
+  <rect width="420" height="270" rx="16" fill="url(#grid-figma)"/>
+  <rect width="420" height="270" rx="16" fill="url(#glow-figma)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="268.5" rx="15.25" fill="none" stroke="#F5E7C6" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <text x="28" y="42" font-family="Kanit, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="2.2" fill="#FF6D1F">05 / INTERFACE CAD</text>
+  <circle cx="386" cy="36" r="4" fill="#FF6D1F" fill-opacity="0.85"/>
+
+  
+      <g transform="translate(275, 130)">
+        <path d="M-22 -42 H0 V-14 H-22 A14 14 0 0 1 -22 -42 Z" fill="#F5E7C6" fill-opacity="0.9"/>
+        <path d="M0 -42 H22 A14 14 0 0 1 22 -14 H0 V-42 Z" fill="#FF6D1F"/>
+        <path d="M-22 -14 H0 V14 H-22 A14 14 0 0 1 -22 -14 Z" fill="#FAF3E1" fill-opacity="0.45"/>
+        <circle cx="14" cy="0" r="14" fill="#F5E7C6" fill-opacity="0.72"/>
+        <path d="M-22 14 H0 V28 A14 14 0 0 1 -22 14 Z" fill="#FF6D1F" fill-opacity="0.65"/>
+        <rect x="-36" y="-50" width="76" height="98" rx="4" fill="none" stroke="#F5E7C6" stroke-opacity="0.16" stroke-dasharray="3 4"/>
+      </g>
+
+  <line x1="28" y1="184" x2="188" y2="184" stroke="#F5E7C6" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="28" y="218" font-family="Kanit, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.6" fill="#FAF3E1">FIGMA</text>
+  <text x="28" y="242" font-family="Kanit, Arial, sans-serif" font-weight="400" font-size="13" fill="#F5E7C6" fill-opacity="0.76">Design Systems &amp; Wireframes</text>
+</svg>

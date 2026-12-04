@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="540" viewBox="0 0 420 270" role="img" aria-label="ANTIGRAVITY - AI Coding &amp; Autonomous Builds">
+  <defs>
+    <linearGradient id="bg-antigravity" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="55%" stop-color="#222222"/>
+      <stop offset="100%" stop-color="#2B241E"/>
+    </linearGradient>
+    <radialGradient id="glow-antigravity" cx="78%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#FF6D1F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF6D1F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-antigravity" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#F5E7C6" stroke-opacity="0.05" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="270" rx="16" fill="url(#bg-antigravity)"/>
+  <rect width="420" height="270" rx="16" fill="url(#grid-antigravity)"/>
+  <rect width="420" height="270" rx="16" fill="url(#glow-antigravity)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="268.5" rx="15.25" fill="none" stroke="#F5E7C6" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <text x="28" y="42" font-family="Kanit, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="2.2" fill="#FF6D1F">01 / AGENTIC IDE</text>
+  <circle cx="386" cy="36" r="4" fill="#FF6D1F" fill-opacity="0.85"/>
+
+  
+      <g transform="translate(275, 130)">
+        <circle cx="0" cy="0" r="56" fill="none" stroke="#F5E7C6" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="4 6"/>
+        <circle cx="0" cy="0" r="38" fill="#FF6D1F" fill-opacity="0.12" stroke="#FF6D1F" stroke-width="2"/>
+        <path d="M0 -24 L20 20 L10 20 L0 -2 L-10 20 L-20 20 Z" fill="#FAF3E1"/>
+        <ellipse cx="0" cy="6" rx="46" ry="13" transform="rotate(-18)" fill="none" stroke="#FF6D1F" stroke-width="2.2"/>
+        <circle cx="38" cy="-8" r="4.5" fill="#FF6D1F"/>
+      </g>
+
+  <line x1="28" y1="184" x2="188" y2="184" stroke="#F5E7C6" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="28" y="218" font-family="Kanit, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.6" fill="#FAF3E1">ANTIGRAVITY</text>
+  <text x="28" y="242" font-family="Kanit, Arial, sans-serif" font-weight="400" font-size="13" fill="#F5E7C6" fill-opacity="0.76">AI Coding &amp; Autonomous Builds</text>
+</svg>
