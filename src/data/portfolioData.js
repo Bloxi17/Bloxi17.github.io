@@ -11,7 +11,7 @@ export const PROFILE = {
   location: 'Chhindwara, India',
   roleLabel: 'Developer + Designer',
   portraitSrc: portraitImg,
-  portraitAlt: 'Motion portrait of Ainesh Joel Hamilton in dark quarter-zip pullover and jeans',
+  portraitAlt: 'Outdoor portrait of Ainesh Joel Hamilton in patterned sweater under clear sky',
   bio: 'Full-stack web developer and visual designer building crisp React interfaces, kinetic GSAP motion, and fast production software.',
   aboutStatement:
     'I bridge clean code architecture with bold editorial craft. From interactive React builds and motion systems in Antigravity and GSAP to visual compositions in Photoshop and Canva, every screen is engineered to feel fast, tactile, and deliberate.',

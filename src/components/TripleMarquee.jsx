@@ -4,7 +4,7 @@ import { MARQUEE_ROWS } from '../data/portfolioData';
 
 function MarqueeTile({ item }) {
   return (
-    <div className="marquee-tile group relative h-[180px] w-[280px] shrink-0 overflow-hidden rounded-2xl border border-[#F5E7C6]/15 bg-[#181818] sm:h-[225px] sm:w-[350px] lg:h-[270px] lg:w-[420px]">
+    <div className="marquee-tile group relative h-[180px] w-[280px] shrink-0 overflow-hidden rounded-2xl border border-[#7B3F00]/45 bg-[#3D1C02] sm:h-[225px] sm:w-[350px] lg:h-[270px] lg:w-[420px]">
       <img
         src={item.src}
         alt={`${item.name} - ${item.category}`}
@@ -35,21 +35,18 @@ export function TripleMarquee() {
         scrub: 0.75,
       };
 
-      // Row 1: RIGHT (+scrollY * 0.4 equivalent proportional scrub)
       gsap.fromTo(
         row1Ref.current,
         { x: -340 },
         { x: 140, ease: 'none', scrollTrigger: commonTrigger }
       );
 
-      // Row 2: LEFT (negative scroll offset)
       gsap.fromTo(
         row2Ref.current,
         { x: -60 },
         { x: -460, ease: 'none', scrollTrigger: commonTrigger }
       );
 
-      // Row 3: RIGHT (positive offset)
       gsap.fromTo(
         row3Ref.current,
         { x: -380 },
@@ -66,21 +63,21 @@ export function TripleMarquee() {
       id="tools"
       ref={sectionRef}
       aria-labelledby="tools-heading"
-      className="relative overflow-hidden border-t border-[#F5E7C6]/12 bg-[#222222] py-20 md:py-28"
+      className="relative overflow-hidden border-t border-[#7B3F00]/20 bg-[#FAF8F5] py-20 text-[#3D1C02] md:py-28"
     >
       <div className="mx-auto mb-12 flex max-w-[1440px] flex-col justify-between gap-4 px-5 md:flex-row md:items-end md:px-12">
         <div>
-          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.24em] text-[#FF6D1F]">
+          <p className="mb-2 text-xs font-bold uppercase tracking-[0.24em] text-[#0047AB]">
             Daily Stack & Studio Weapons
           </p>
           <h2
             id="tools-heading"
-            className="text-[clamp(2.5rem,7vw,5.5rem)] font-black uppercase leading-[0.9] tracking-tight text-[#FAF3E1]"
+            className="text-[clamp(2.5rem,7vw,5.5rem)] font-black uppercase leading-[0.9] tracking-tight text-[#3D1C02]"
           >
             Tools I Build With
           </h2>
         </div>
-        <p className="max-w-xs text-sm font-light text-[#F5E7C6]/75">
+        <p className="max-w-xs text-sm font-normal text-[#3D1C02]/75">
           Every workflow bridges rapid agentic coding, precision interface design, and tactile raster craft.
         </p>
       </div>

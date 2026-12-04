@@ -53,18 +53,18 @@ export function MagneticImage({ src, alt, className = '' }) {
   return (
     <div
       ref={containerRef}
-      className={`magnetic-frame relative overflow-hidden rounded-t-[300px] rounded-b-[28px] border border-[#F5E7C6]/20 bg-[#181818] will-change-transform ${className}`}
+      className={`magnetic-frame relative overflow-hidden rounded-t-[300px] rounded-b-[28px] border-2 border-[#7B3F00]/30 bg-[#EFE9DF] will-change-transform ${className}`}
     >
       <img
         src={src}
         alt={alt}
-        className="h-full w-full object-cover object-top brightness-[0.98] contrast-[1.03]"
+        className="h-full w-full object-cover object-top brightness-[1.01] contrast-[1.02]"
         loading="eager"
         decoding="async"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#222222]/90 via-[#222222]/15 to-[#FF6D1F]/5"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#FAF8F5]/85 via-transparent to-transparent"
       />
     </div>
   );

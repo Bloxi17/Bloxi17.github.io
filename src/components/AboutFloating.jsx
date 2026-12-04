@@ -97,23 +97,23 @@ export function AboutFloating() {
       id="about"
       ref={sectionRef}
       aria-labelledby="about-heading"
-      className="relative flex min-h-[78dvh] items-center justify-center overflow-hidden border-t border-[#F5E7C6]/10 bg-[#181818] px-6 py-36 md:py-44"
+      className="relative flex min-h-[78dvh] items-center justify-center overflow-hidden border-t border-[#7B3F00]/45 bg-[#3D1C02] px-6 py-36 text-[#FAF8F5] md:py-44"
     >
       {/* Four Corner Floating Tool Badges */}
       {FLOATING_BADGES.map(({ id, label, tag, Icon, position }) => (
         <div
           key={id}
           aria-hidden="true"
-          className={`floating-corner-badge pointer-events-none absolute ${position} z-10 flex items-center gap-2.5 rounded-2xl border border-[#F5E7C6]/15 bg-[#222222]/90 px-3.5 py-2.5 shadow-[0_12px_36px_rgba(0,0,0,0.45)]`}
+          className={`floating-corner-badge pointer-events-none absolute ${position} z-10 flex items-center gap-2.5 rounded-2xl border border-[#7B3F00]/65 bg-[#2A1201]/95 px-3.5 py-2.5 shadow-[0_14px_36px_rgba(0,0,0,0.35)]`}
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#FF6D1F]/15 text-[#FF6D1F]">
+          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#0047AB] text-[#FAF8F5]">
             <Icon className="h-4 w-4" />
           </span>
-          <div className="hidden sm:block text-left">
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-[#FF6D1F]">
+          <div className="hidden text-left sm:block">
+            <span className="block text-[10px] font-bold uppercase tracking-[0.2em] text-[#8CC0FF]">
               {tag}
             </span>
-            <span className="block text-xs font-medium text-[#FAF3E1]">{label}</span>
+            <span className="block text-xs font-medium text-[#FAF8F5]">{label}</span>
           </div>
         </div>
       ))}
@@ -122,18 +122,18 @@ export function AboutFloating() {
       <div className="about-reveal relative z-20 mx-auto max-w-2xl text-center">
         <p
           id="about-heading"
-          className="mb-5 text-xs font-semibold uppercase tracking-[0.26em] text-[#FF6D1F]"
+          className="mb-5 inline-block rounded-full bg-[#0047AB] px-4 py-1 text-xs font-bold uppercase tracking-[0.24em] text-[#FAF8F5]"
         >
           About Ainesh
         </p>
-        <p className="text-[1.4rem] font-medium leading-[1.6] tracking-[-0.01em] text-[#FAF3E1]">
+        <p className="text-[1.4rem] font-medium leading-[1.6] tracking-[-0.01em] text-[#FAF8F5]">
           {PROFILE.aboutStatement}
         </p>
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#F5E7C6]/75">
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#FAF8F5]/90">
           {['Antigravity', 'Photoshop', 'Canva', 'Claude', 'React', 'GSAP'].map((tool) => (
             <span
               key={tool}
-              className="rounded-full border border-[#F5E7C6]/15 bg-[#222222] px-3.5 py-1.5"
+              className="rounded-full border border-[#7B3F00]/75 bg-[#2A1201] px-3.5 py-1.5"
             >
               {tool}
             </span>

@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="540" viewBox="0 0 420 270" role="img" aria-label="GIT + PAGES - Clean Commits &amp; Live Releases">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="540" viewBox="0 0 420 270" role="img" aria-label="GIT + PAGES">
   <defs>
     <linearGradient id="bg-git" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#171717"/>
-      <stop offset="55%" stop-color="#222222"/>
-      <stop offset="100%" stop-color="#2B241E"/>
+      <stop offset="0%" stop-color="#2B1201"/>
+      <stop offset="55%" stop-color="#3D1C02"/>
+      <stop offset="100%" stop-color="#562A05"/>
     </linearGradient>
     <radialGradient id="glow-git" cx="78%" cy="42%" r="48%">
-      <stop offset="0%" stop-color="#FF6D1F" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#FF6D1F" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0047AB" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0047AB" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid-git" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#F5E7C6" stroke-opacity="0.05" stroke-width="0.75"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FAF8F5" stroke-opacity="0.06" stroke-width="0.75"/>
     </pattern>
   </defs>
   <rect width="420" height="270" rx="16" fill="url(#bg-git)"/>
   <rect width="420" height="270" rx="16" fill="url(#grid-git)"/>
   <rect width="420" height="270" rx="16" fill="url(#glow-git)"/>
-  <rect x="0.75" y="0.75" width="418.5" height="268.5" rx="15.25" fill="none" stroke="#F5E7C6" stroke-opacity="0.16" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="418.5" height="268.5" rx="15.25" fill="none" stroke="#7B3F00" stroke-width="1.5"/>
 
-  <text x="28" y="42" font-family="Kanit, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="2.2" fill="#FF6D1F">12 / SHIP WORKFLOW</text>
-  <circle cx="386" cy="36" r="4" fill="#FF6D1F" fill-opacity="0.85"/>
+  <text x="28" y="42" font-family="Kanit, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="2.2" fill="#8CC0FF">12 / SHIP WORKFLOW</text>
+  <circle cx="386" cy="36" r="4.5" fill="#0047AB" stroke="#FAF8F5" stroke-width="1.2"/>
 
   
       <g transform="translate(275, 130)">
-        <line x1="-30" y1="-34" x2="-30" y2="34" stroke="#FAF3E1" stroke-width="2.5"/>
-        <path d="M-30 -10 C-30 8, 22 4, 22 26" fill="none" stroke="#FF6D1F" stroke-width="2.5"/>
-        <circle cx="-30" cy="-30" r="8" fill="#222222" stroke="#FAF3E1" stroke-width="2.5"/>
-        <circle cx="-30" cy="30" r="8" fill="#222222" stroke="#FAF3E1" stroke-width="2.5"/>
-        <circle cx="22" cy="26" r="9" fill="#FF6D1F" stroke="#FAF3E1" stroke-width="2"/>
+        <line x1="-30" y1="-34" x2="-30" y2="34" stroke="#FAF8F5" stroke-width="2.5"/>
+        <path d="M-30 -10 C-30 8, 22 4, 22 26" fill="none" stroke="#5EA0FF" stroke-width="2.5"/>
+        <circle cx="-30" cy="-30" r="8" fill="#3D1C02" stroke="#FAF8F5" stroke-width="2.5"/>
+        <circle cx="-30" cy="30" r="8" fill="#3D1C02" stroke="#FAF8F5" stroke-width="2.5"/>
+        <circle cx="22" cy="26" r="9" fill="#0047AB" stroke="#FAF8F5" stroke-width="2"/>
       </g>
 
-  <line x1="28" y1="184" x2="188" y2="184" stroke="#F5E7C6" stroke-opacity="0.2" stroke-width="1"/>
-  <text x="28" y="218" font-family="Kanit, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.6" fill="#FAF3E1">GIT + PAGES</text>
-  <text x="28" y="242" font-family="Kanit, Arial, sans-serif" font-weight="400" font-size="13" fill="#F5E7C6" fill-opacity="0.76">Clean Commits &amp; Live Releases</text>
+  <line x1="28" y1="184" x2="188" y2="184" stroke="#7B3F00" stroke-width="1.2"/>
+  <text x="28" y="218" font-family="Kanit, Arial, sans-serif" font-weight="900" font-size="30" letter-spacing="-0.6" fill="#FAF8F5">GIT + PAGES</text>
+  <text x="28" y="242" font-family="Kanit, Arial, sans-serif" font-weight="400" font-size="13" fill="#FAF8F5" fill-opacity="0.78">Clean Commits &amp; Live Releases</text>
 </svg>
