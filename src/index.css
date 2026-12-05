@@ -30,6 +30,21 @@
   }
 }
 
+/* Hide default system cursor across desktop fine pointers when custom Spider cursor is active */
+@media (hover: hover) and (pointer: fine) {
+  html.spider-cursor-enabled,
+  html.spider-cursor-enabled body,
+  html.spider-cursor-enabled *,
+  html.spider-cursor-enabled a,
+  html.spider-cursor-enabled button,
+  html.spider-cursor-enabled [role="button"],
+  html.spider-cursor-enabled input,
+  html.spider-cursor-enabled textarea,
+  html.spider-cursor-enabled select {
+    cursor: none !important;
+  }
+}
+
 /* Primary Cobalt Blue Pulse CTA Button with crisp tactile depth */
 .pulse-cta {
   background: linear-gradient(135deg, #00317A 0%, #0047AB 60%, #1F67CC 100%);
