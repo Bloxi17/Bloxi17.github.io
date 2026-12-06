@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-washi: #F2EFE9;
+  --color-stone: #EAE4D7;
+  --color-sumi: #141311;
+  --color-matcha: #4D6B53;
+  --color-amber: #B56738;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F2EFE9;
+    color: #141311;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    background-color: #F2EFE9;
+    color: #141311;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4D6B53;
+    outline-offset: 3px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.kissa-cursor-enabled,
+  html.kissa-cursor-enabled body,
+  html.kissa-cursor-enabled *,
+  html.kissa-cursor-enabled a,
+  html.kissa-cursor-enabled button,
+  html.kissa-cursor-enabled input,
+  html.kissa-cursor-enabled [role="button"] {
+    cursor: none !important;
+  }
+}
+
+/* Subtle organic Washi fiber overlay */
+.washi-grain {
+  background-image: radial-gradient(rgba(20, 19, 17, 0.05) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.tabular-telemetry {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Editorial photographic grading */
+.kissa-photo {
+  filter: contrast(1.06) saturate(0.86) sepia(0.08);
+}
+
+/* Infinite horizontal marquee animation */
+@keyframes kissa-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes kissa-marquee-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-kissa-marquee {
+  animation: kissa-marquee 34s linear infinite;
+}
+
+.animate-kissa-marquee-reverse {
+  animation: kissa-marquee-reverse 38s linear infinite;
+}
+
+.marquee-pause-zone:hover .animate-kissa-marquee,
+.marquee-pause-zone:hover .animate-kissa-marquee-reverse {
+  animation-play-state: paused;
+}
+
+/* Custom range sliders for the Brew Dial-In Lab */
+input[type="range"].kissa-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(20, 19, 17, 0.16);
+  outline: none;
+}
+
+input[type="range"].kissa-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #141311;
+  border: 2px solid #F2EFE9;
+  box-shadow: 0 4px 12px rgba(20, 19, 17, 0.28);
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+}
+
+input[type="range"].kissa-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.16);
+  background: #4D6B53;
+}
+
+input[type="range"].kissa-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #141311;
+  border: 2px solid #F2EFE9;
+  box-shadow: 0 4px 12px rgba(20, 19, 17, 0.28);
+  cursor: pointer;
+}
+
+/* Thermal receipt perforated zig-zag edge */
+.receipt-edge-bottom {
+  background-image: linear-gradient(135deg, #FAF8F3 50%, transparent 50%),
+    linear-gradient(225deg, #FAF8F3 50%, transparent 50%);
+  background-position: bottom left;
+  background-size: 14px 14px;
+  background-repeat: repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kissa-marquee,
+  .animate-kissa-marquee-reverse {
+    animation: none !important;
+  }
+}

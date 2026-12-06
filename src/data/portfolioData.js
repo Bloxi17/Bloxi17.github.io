@@ -103,3 +103,34 @@ export const FEATURED_PROJECT = {
     },
   },
 };
+
+export const PROJECTS = [
+  FEATURED_PROJECT,
+  {
+    number: '02',
+    title: 'KISSA SORA',
+    category: '3D Brew Telemetry Lab + Interactive Kyoto Roastery',
+    year: '2026',
+    liveUrl: './cafe-kissa/',
+    summary:
+      'Editorial Kyoto craft cafe & Uji matcha lab featuring a procedural Three.js fluted ceramic dripper, Lenis + GSAP scroll-pop choreography, real-time brew physics dial-in simulator, thermal order slip drawer, and synthesized Web Audio feedback.',
+    stack: ['React', 'Three.js', 'GSAP', 'Lenis', 'Tailwind CSS', 'Web Audio'],
+    images: {
+      primary: {
+        src: './images/project/kissa-hero.jpg',
+        alt: 'KISSA SORA editorial split hero with 3D fluted ceramic pour-over dripper',
+        label: '3D Vessel + Editorial Hero',
+      },
+      topSecondary: {
+        src: './images/project/kissa-brewlab.jpg',
+        alt: 'KISSA SORA live brew physics dial-in bench and sensory radar',
+        label: 'Live Brew Physics Lab',
+      },
+      bottomSecondary: {
+        src: './images/project/kissa-menu.jpg',
+        alt: 'KISSA SORA tasting menu and Kyoto craft bento grid',
+        label: 'Tasting Menu + Bento',
+      },
+    },
+  },
+];
