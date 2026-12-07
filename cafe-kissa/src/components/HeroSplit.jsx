@@ -80,9 +80,9 @@ export function HeroSplit({ introReady }) {
 
   return (
     <section
-      id="top"
+      id="vessel"
       ref={sectionRef}
-      className="washi-grain relative flex min-h-[100dvh] items-center pt-28 pb-20 md:pt-32 md:pb-28"
+      className="washi-grain relative flex min-h-[92dvh] items-center border-t border-[#141311]/15 py-24 md:py-32"
     >
       <div
         aria-hidden="true"
@@ -96,7 +96,7 @@ export function HeroSplit({ introReady }) {
       <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-5 md:px-10 lg:grid-cols-12 lg:gap-8">
         {/* Left: Editorial Split Headline (max-w-6xl, strictly 2-3 lines) */}
         <div className="relative z-10 lg:col-span-7">
-          <h1 className="hero-enter max-w-6xl text-[clamp(2.85rem,5.4vw,5.4rem)] font-black tracking-[-0.03em] leading-[0.98] text-[#141311]">
+          <h2 className="hero-enter max-w-6xl text-[clamp(2.85rem,5.4vw,5.4rem)] font-black tracking-[-0.03em] leading-[0.98] text-[#141311]">
             Kyoto precision{' '}
             <span
               className="mx-1 inline-block h-[0.72em] w-[1.65em] rounded-full border border-[#141311]/20 bg-cover bg-center align-middle shadow-sm"
@@ -104,7 +104,7 @@ export function HeroSplit({ introReady }) {
               aria-hidden="true"
             />{' '}
             for slow pour coffee and Uji tea.
-          </h1>
+          </h2>
 
           <p className="hero-enter mt-7 max-w-xl text-base leading-relaxed text-[#141311]/75 md:text-lg">
             At Kissa Sora, every Shigaraki ceramic dripper, roast curve, and stone-milled Uji

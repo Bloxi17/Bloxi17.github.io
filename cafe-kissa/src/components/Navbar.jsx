@@ -3,6 +3,7 @@ import { ArrowUpLeft, Receipt, Volume2, VolumeX } from 'lucide-react';
 import { kissaAudio } from '../audio/kissaAudio';
 
 const NAV_LINKS = [
+  { id: 'vessel', label: 'Vessel', href: '#vessel' },
   { id: 'craft', label: 'Craft', href: '#craft' },
   { id: 'ritual', label: 'Ritual', href: '#ritual' },
   { id: 'brew-lab', label: 'Brew Lab', href: '#brew-lab' },

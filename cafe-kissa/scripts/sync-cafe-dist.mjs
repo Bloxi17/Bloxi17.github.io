@@ -22,14 +22,16 @@ if (existsSync(faviconSrc)) {
   cpSync(faviconSrc, faviconDest);
 }
 
-const assetsSrc = resolve(distDir, 'assets');
-const assetsDest = resolve(rootDir, 'assets');
-if (existsSync(assetsSrc)) {
-  if (existsSync(assetsDest)) {
-    rmSync(assetsDest, { recursive: true, force: true });
+for (const folder of ['assets', 'hero-fx']) {
+  const srcFolder = resolve(distDir, folder);
+  const destFolder = resolve(rootDir, folder);
+  if (existsSync(srcFolder)) {
+    if (existsSync(destFolder)) {
+      rmSync(destFolder, { recursive: true, force: true });
+    }
+    mkdirSync(destFolder, { recursive: true });
+    cpSync(srcFolder, destFolder, { recursive: true });
   }
-  mkdirSync(assetsDest, { recursive: true });
-  cpSync(assetsSrc, assetsDest, { recursive: true });
 }
 
-console.log('Synced cafe-kissa/dist -> cafe-kissa/index.html + cafe-kissa/assets/');
+console.log('Synced cafe-kissa/dist -> cafe-kissa/index.html + assets/ + hero-fx/');

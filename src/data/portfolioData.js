@@ -118,8 +118,8 @@ export const PROJECTS = [
     images: {
       primary: {
         src: './images/project/kissa-hero.jpg',
-        alt: 'KISSA SORA editorial split hero with 3D fluted ceramic pour-over dripper',
-        label: '3D Vessel + Editorial Hero',
+        alt: 'KISSA SORA Japanese Washi scroll hero with WebGL 3D curl and live Sumi-e Enso brushwork',
+        label: 'Japanese Scroll + Enso Hero',
       },
       topSecondary: {
         src: './images/project/kissa-brewlab.jpg',

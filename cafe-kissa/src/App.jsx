@@ -4,6 +4,7 @@ import { gsap, ScrollTrigger } from './lib/gsap';
 import { Preloader } from './components/Preloader';
 import { MagneticCursor } from './components/MagneticCursor';
 import { Navbar } from './components/Navbar';
+import { JapaneseKissaHero } from './components/JapaneseKissaHero';
 import { HeroSplit } from './components/HeroSplit';
 import { RoastMarquee } from './components/RoastMarquee';
 import { BentoShowcase } from './components/BentoShowcase';
@@ -129,6 +130,7 @@ export function App() {
       />
 
       <main id="main-content" className="w-full max-w-full overflow-x-clip">
+        <JapaneseKissaHero introReady={introReady} />
         <HeroSplit introReady={introReady} />
         <RoastMarquee />
         <BentoShowcase />
